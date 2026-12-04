@@ -1652,7 +1652,161 @@
    "decisions": []
   }
  },
- "pending": null,
+ "pending": {
+  "asof": "2026-12-03",
+  "created": "2026-12-04T19:57:53Z",
+  "week": 8,
+  "orders": {
+   "claude-opus-5.5": {
+    "weights": {
+     "SPY": 0.1,
+     "QQQ": -0.05,
+     "AAPL": 0.1,
+     "TLT": 0.1,
+     "BTC": -0.05,
+     "ETH": -0.05
+    },
+    "thesis": "Strong dollar and rising yields pressure crypto and high-beta tech; defensive quality equities hold up better.",
+    "note": "Kept the crypto and QQQ shorts working after BTC's 14% drop and trimmed TLT to 10% as yields keep rising. Large cash buffer limits risk amid elevated realized volatility.",
+    "model": "anthropic/claude-opus-5.5",
+    "usage": {
+     "prompt_tokens": 2011,
+     "completion_tokens": 219,
+     "cost_usd": 0.012424,
+     "seconds": 4.7,
+     "served_by": "anthropic/claude-opus-5.5"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $1,006,593 (+0.66% since you started with $1,000,000)\n- Current book (share of NAV): TLT 15%, SPY 10%, AAPL 10%, ETH -5%, QQQ -5%, BTC -5%\n- Your last thesis: Strong dollar and rising yields keep pressure on crypto and high-beta tech; AAPL leadership holds.\n\nSet your target weights for today."
+   },
+   "gpt-6-astra": {
+    "weights": {
+     "SPY": 0.1,
+     "AAPL": 0.3,
+     "TLT": 0.15,
+     "ETH": -0.05
+    },
+    "thesis": "Favor Apple's relative resilience and liquidity as rising yields pressure duration and crypto weakness persists.",
+    "note": "Trim TLT by five percentage points and add five to AAPL, whose positive medium-term trend and comparatively low equity volatility remain attractive. Keep cash at 50% and retain the small ETH short without chasing its decline; leave other positions unchanged to limit turnover.",
+    "model": "openai/gpt-6-astra",
+    "usage": {
+     "prompt_tokens": 1320,
+     "completion_tokens": 275,
+     "cost_usd": 0.0302425,
+     "seconds": 8.1,
+     "served_by": "openai/gpt-6-astra"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $989,937 (-1.01% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 25%, TLT 20%, SPY 10%, ETH -5%\n- Your last thesis: Rising yields weaken duration's defensive appeal; Apple's relative strength and substantial liquidity remain preferable amid fragile risk sentiment.\n\nSet your target weights for today."
+   },
+   "grok-4.7": {
+    "weights": {
+     "SPY": 0.12,
+     "QQQ": 0.08,
+     "AAPL": 0.25,
+     "GLD": 0.05
+    },
+    "thesis": "Quality equities and cash; avoid broken high-beta as yields stay high.",
+    "note": "Kept Apple as the core holding and trimmed SPY slightly to add a small QQQ sleeve after Nasdaq resilience and a sharp VIX drop. Added a modest gold hedge. Stayed out of crypto, Nvidia, bonds, and oil.",
+    "model": "x-ai/grok-4.7",
+    "usage": {
+     "prompt_tokens": 2568,
+     "completion_tokens": 1522,
+     "cost_usd": 0.01254,
+     "seconds": 21.0,
+     "served_by": "x-ai/grok-4.7"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $988,752 (-1.12% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 25%, SPY 15%\n- Your last thesis: Favor quality and cash as yields rise and high-beta assets stay broken.\n\nSet your target weights for today."
+   },
+   "gemini-3.8-flash": {
+    "weights": {
+     "QQQ": -0.15,
+     "AAPL": 0.15,
+     "TLT": 0.1,
+     "GLD": 0.1
+    },
+    "thesis": "Rate headwinds and crypto capitulation favor defensive positioning, modest gold accumulation, and light equity exposure.",
+    "note": "Reduced short QQQ and long AAPL slightly to trim gross exposure amidst elevated volatility. Trimmed TLT on persistent yield pressure while increasing GLD to capture safe-haven momentum.",
+    "model": "google/gemini-3.8-flash",
+    "usage": {
+     "prompt_tokens": 1574,
+     "completion_tokens": 156,
+     "cost_usd": 0.0017655,
+     "seconds": 2.9,
+     "served_by": "google/gemini-3.8-flash"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $991,207 (-0.88% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 20%, QQQ -20%, TLT 15%, GLD 5%\n- Your last thesis: Persistent rate pressure and tech fragility warrant extending tech hedges while taking modest defensive commodity exposure.\n\nSet your target weights for today."
+   },
+   "deepseek-v4-pro": {
+    "weights": {
+     "AAPL": 0.25,
+     "BTC": -0.03,
+     "ETH": -0.03
+    },
+    "thesis": "Rising yields and strong dollar favor defensive equity and cash; keep small crypto shorts.",
+    "note": "No changes. AAPL remains defensive given low volatility and relative strength. Crypto downtrend persists, but shorts stay small to limit snapback risk.",
+    "model": "deepseek/deepseek-v4-pro-0813",
+    "usage": {
+     "prompt_tokens": 1378,
+     "completion_tokens": 2409,
+     "cost_usd": 0.01134482,
+     "seconds": 24.8,
+     "served_by": "deepseek/deepseek-v4-pro-0813"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $1,016,508 (+1.65% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 25%, BTC -3%, ETH -3%\n- Your last thesis: Rising yields and dollar favor defensive equity and cash; reduce bond and short risks.\n\nSet your target weights for today."
+   },
+   "qwen-3.8-max": {
+    "weights": {
+     "SPY": 0.15,
+     "QQQ": 0.1,
+     "AAPL": 0.25
+    },
+    "thesis": "VIX collapse signals stabilization; lean into quality and tech momentum while macro remains hawkish.",
+    "note": "Added QQQ 10% to capture tech bounce and VIX-driven risk appetite. Increased SPY to 15% for broader beta. Kept AAPL core at 25% as relative strength leader. Crypto and commodities remain avoided amid dollar strength and rising yields.",
+    "model": "qwen/qwen3.8-max-prime",
+    "usage": {
+     "prompt_tokens": 1318,
+     "completion_tokens": 1204,
+     "cost_usd": 0.01972,
+     "seconds": 17.9,
+     "served_by": "qwen/qwen3.8-max-prime"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $979,928 (-2.01% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 25%, SPY 10%\n- Your last thesis: Rising yields kill TLT trade; AAPL relative strength persists; stay defensive amid hawkish macro.\n\nSet your target weights for today."
+   },
+   "kimi-k3": {
+    "weights": {
+     "SPY": 0.1,
+     "AAPL": 0.25,
+     "GLD": 0.1
+    },
+    "thesis": "Crypto and NVDA crashing with rising yields; stay defensive, hold quality, add small gold bounce.",
+    "note": "Exited TLT as yields keep climbing (10y 5.07%). Kept AAPL and SPY for stability, added 10% GLD on its rebound while staying well off highs. Avoiding BTC/ETH/NVDA given severe downtrends and extreme volatility; heavy cash preserves capital.",
+    "model": "moonshotai/kimi-k3",
+    "usage": {
+     "prompt_tokens": 1447,
+     "completion_tokens": 284,
+     "cost_usd": 0.00576315,
+     "seconds": 2.8,
+     "served_by": "moonshotai/kimi-k3"
+    },
+    "status": "ok",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $980,429 (-1.96% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 25%, TLT 15%, SPY 10%\n- Your last thesis: High yields and tech/crypto weakness warrant staying defensive; trim Treasuries, keep quality and heavy cash.\n\nSet your target weights for today."
+   },
+   "step-5": {
+    "weights": null,
+    "thesis": "",
+    "note": "",
+    "model": "stepfun/step-5-preview",
+    "usage": null,
+    "status": "error: stepfun/step-5-preview: 404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions",
+    "brief": "MARKET BRIEF \u2014 data through 2026-12-03 (closing prices)\n\nASSETS (price | 1d | 1w | 4w | 12w | 20d vol, annualised | vs 50-day avg | vs 52-week high)\nSPY   S&P 500 ETF                    739.18 |  +0.0% |   +3.1% |   +0.8% |   -2.5% |  30.9% |   -2.1% |   -5.1%\nQQQ   Nasdaq-100 ETF                 672.16 |  +0.9% |   +6.0% |   +3.9% |   -5.2% |  47.1% |   -4.0% |  -11.5%\nNVDA  Nvidia                         150.57 |  -0.8% |   +0.9% |  -17.1% |  -31.0% | 126.6% |  -23.3% |  -37.1%\nAAPL  Apple                          346.85 |  -1.2% |   -2.5% |   +0.8% |   +6.2% |  19.0% |   +0.7% |   -3.3%\nTLT   20+ Year Treasury ETF           79.87 |  +0.1% |   -2.9% |   -2.5% |   -1.1% |  13.0% |   -0.2% |  -12.1%\nGLD   Gold ETF                       342.82 |  +2.2% |   +4.7% |   -8.7% |  -13.5% |  31.2% |   -6.0% |  -30.9%\nUSO   Oil ETF                        140.18 |  -3.6% |   +0.2% |   -5.4% |  -11.5% |  40.2% |   -6.2% |  -17.3%\nBTC   Bitcoin                     51,261.12 | -14.2% |  -15.5% |  -32.7% |  -33.5% |  82.1% |  -28.2% |  -40.7%\nETH   Ether                        1,567.65 |  -6.5% |   -7.9% |  -30.6% |  -36.3% |  68.6% |  -23.7% |  -43.2%\n\nMACRO (latest | change over 4 weeks)\n- US 10y Treasury yield (%): 5.07 (+0.17)\n- US 2y Treasury yield (%): 4.86 (+0.28)\n- Fed funds rate (%): 3.89 (+0.01)\n- VIX: 18.46 (-9.72)\n- Broad US dollar index: 123.99 (+2.32)\n- CPI inflation, year over year: 4.1% (as of 2026-10)\n\nYOUR FUND \u2014 day 8\n- Net asset value: $988,384 (-1.16% since you started with $1,000,000)\n- Current book (share of NAV): AAPL 20%, TLT 20%\n- Your last thesis: \n\nSet your target weights for today."
+   }
+  }
+ },
  "weeks": [
   {
    "week": 1,
